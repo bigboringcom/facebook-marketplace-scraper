@@ -1,0 +1,16 @@
+{
+  "name": "facebook-marketplace-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Facebook Marketplace listings - extract product titles, prices, locations, seller info, and images.",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo \"No tests defined yet\""
+  },
+  "dependencies": {
+    "apify": "^3.2.0",
+    "cheerio": "^1.0.0-rc.12",
+    "crawlee": "^3.9.0"
+  }
+}

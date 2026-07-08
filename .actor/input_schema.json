@@ -1,0 +1,35 @@
+{
+    "title": "Facebook Marketplace Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "searchUrl": {
+            "title": "Facebook Marketplace URL",
+            "type": "string",
+            "description": "Paste a Facebook Marketplace search or category URL.",
+            "editor": "textfield",
+            "prefill": "https://www.facebook.com/marketplace/category/vehicles"
+        },
+        "location": {
+            "title": "Location",
+            "type": "string",
+            "description": "Optional location context (e.g., 'New York, NY'). Used as fallback when location is not extracted from the listing.",
+            "editor": "textfield"
+        },
+        "maxItems": {
+            "title": "Max Items",
+            "type": "integer",
+            "description": "Maximum number of listings to extract.",
+            "default": 100,
+            "minimum": 1
+        },
+        "maxRunTimeMinutes": {
+            "title": "Max Run Time (Minutes)",
+            "type": "integer",
+            "description": "Gracefully kills the scraper after this many minutes to prevent runaway costs.",
+            "default": 5,
+            "minimum": 1
+        }
+    },
+    "required": ["searchUrl"]
+}

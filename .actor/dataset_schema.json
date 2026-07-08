@@ -1,0 +1,35 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": { "title": "Listing ID", "type": "string", "description": "Facebook Marketplace listing ID" },
+      "title": { "title": "Title", "type": "string", "description": "Listing title" },
+      "price": { "title": "Price", "type": "string", "description": "Listed price" },
+      "currency": { "title": "Currency", "type": "string", "description": "Price currency" },
+      "description": { "title": "Description", "type": "string", "description": "Listing description" },
+      "condition": { "title": "Condition", "type": "string", "description": "Item condition" },
+      "category": { "title": "Category", "type": "string", "description": "Product category" },
+      "location": { "title": "Location", "type": "string", "description": "Seller location" },
+      "imageUrl": { "title": "Image URL", "type": "string", "description": "Main image URL" },
+      "itemUrl": { "title": "Item URL", "type": "string", "description": "Link to the listing" },
+      "sellerName": { "title": "Seller", "type": "string", "description": "Seller name" },
+      "sellerUrl": { "title": "Seller URL", "type": "string", "description": "Seller profile URL" },
+      "datePosted": { "title": "Date Posted", "type": "string", "description": "When the listing was posted" },
+      "extractedAt": { "title": "Extracted At", "type": "string", "description": "ISO timestamp" }
+    },
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["title", "price", "location", "condition", "sellerName", "itemUrl"]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

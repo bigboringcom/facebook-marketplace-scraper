@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema of the scraper",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Extracted Data",
+            "description": "Extracted Facebook Marketplace listings with prices, locations, and seller info.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}
